@@ -57,7 +57,8 @@ MaplatTin が公開する `Tin` クラスの概念と利用パターン。本ペ
 ### パターン1: CDN 最小利用
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@maplat/tin@0.14.2/dist/maplat_tin.umd.js"></script>
+<!-- <version> は README のリリースブロックに記載のリリースへ置き換えてください。 -->
+<script src="https://cdn.jsdelivr.net/npm/@maplat/tin@<version>/dist/maplat_tin.umd.js"></script>
 <script>
   const tin = new maplatTin.default({ wh: [500, 500] });
   tin.setPoints([

@@ -60,7 +60,8 @@ console.log(rev);
 ### UMD
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@maplat/tin@0.14.2/dist/maplat_tin.umd.js"></script>
+<!-- <version> は README のリリースブロックに記載のリリースへ置き換えてください。 -->
+<script src="https://cdn.jsdelivr.net/npm/@maplat/tin@<version>/dist/maplat_tin.umd.js"></script>
 <script>
   const tin = new maplatTin.default({ wh: [500, 500] });
   tin.setPoints([
@@ -78,7 +79,8 @@ console.log(rev);
 
 ```html
 <script type="module">
-  import Tin from 'https://cdn.jsdelivr.net/npm/@maplat/tin@0.14.2/dist/maplat_tin.js';
+  // <version> は README のリリースブロックに記載のリリースへ置き換えてください。
+  import Tin from 'https://cdn.jsdelivr.net/npm/@maplat/tin@<version>/dist/maplat_tin.js';
   const tin = new Tin({ wh: [500, 500] });
   // ...
 </script>
