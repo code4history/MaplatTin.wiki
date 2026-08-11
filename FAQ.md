@@ -40,9 +40,7 @@ Versions before 0.14.2 were published under the "Maplat Limited License 1.1"
 (a restricted license). Starting from 0.14.2, MaplatTin has reverted to
 Apache License 2.0. Note that npmjs.com still shows the restricted license
 notation for past versions — this is an npm display limitation, not a current
-licensing issue. See
-[known-discrepancies](../blob/master/FOSS4G_PREPARE/doc-architecture/known-discrepancies.md)
-for details.
+licensing issue.
 
 ## Does MaplatTin require OpenLayers?
 
